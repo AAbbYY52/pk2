@@ -8,15 +8,15 @@ $username = isset($_SESSION['username']) ? $_SESSION['username'] : '';
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?php echo isset($pageTitle) ? $pageTitle . ' - ' : ''; ?>Магазин Электроники</title>
-    <link rel="stylesheet" href="css/style.css">
+    <title><?php echo isset($pageTitle) ? $pageTitle . ' - ' : ''; ?>GadgetZone - Умные технологии</title>
+    <link rel="stylesheet" href="css/style.css?v=3.0">
 </head>
 <body>
     <header class="header">
         <div class="container">
             <nav class="navbar">
                 <div class="logo">
-                    <a href="index.php">🛍️ TechStore</a>
+                    <a href="index.php">⚡ GadgetZone</a>
                 </div>
                 <ul class="nav-menu">
                     <li><a href="index.php">Главная</a></li>

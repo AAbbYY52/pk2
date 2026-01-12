@@ -39,13 +39,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_SESSION['user_id'])) {
             <div class="contacts-info">
                 <h3>Свяжитесь с нами</h3>
                 <div class="contact-item">
-                    <strong>📧 Email:</strong> info@techstore.ru
+                    <strong>📧 Email:</strong> info@gadgetzone.ru
                 </div>
                 <div class="contact-item">
-                    <strong>📞 Телефон:</strong> +7 (495) 123-45-67
+                    <strong>📞 Телефон:</strong> +7 (495) 987-65-43
                 </div>
                 <div class="contact-item">
-                    <strong>📍 Адрес:</strong> г. Москва, ул. Техническая, д. 10
+                    <strong>📍 Адрес:</strong> г. Москва, ул. Цифровая, д. 25
                 </div>
                 
                 <h3 style="margin-top: 30px;">Режим работы:</h3>
